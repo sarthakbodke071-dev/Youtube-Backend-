@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 5 – Recommended Videos</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background: white;
+  max-width: 900px;
+  padding: 25px;
+  border-left: 6px solid red;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: red;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid red;
+}
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Step 5: Recommendation System</h1>
+
+  <p>
+    After the user watches videos, YouTube suggests other videos that might be interesting.  
+    This is called the <strong>Recommendation System</strong>.
+  </p>
+
+  <h2>What Happens in the Backend?</h2>
+
+  <ul>
+    <li>The backend tracks the videos watched by the user.</li>
+    <li>User interactions such as likes, comments, and watch time are analyzed.</li>
+    <li>Algorithms select videos that are similar or related to the watched content.</li>
+    <li>The server fetches recommended video metadata from the database.</li>
+    <li>The recommended videos are sent back to the client for display.</li>
+  </ul>
+
+  <h2>Why This Step Is Important</h2>
+
+  <p>
+    Recommendations keep users engaged and increase watch time.  
+    This step shows how YouTube uses **user behavior data** and **algorithms** to suggest videos.
+  </p>
+
+  <p class="summary">
+    <strong>In simple words:</strong><br>
+    YouTube analyzes your watch history and interactions, then suggests similar or trending videos to keep you watching.
+  </p>
+
+</div>
+
+</body>
+</html>

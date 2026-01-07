@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 1 – User Opens YouTube</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background: white;
+  max-width: 900px;
+  padding: 25px;
+  border-left: 6px solid red;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: red;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid red;
+}
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Step 1: User Opens YouTube</h1>
+
+  <p>
+    When a user opens YouTube using a web browser or a mobile application,
+    the process starts from the client side.
+  </p>
+
+  <p>
+    The client (browser/app) sends an <strong>HTTP request</strong> to YouTube’s backend servers
+    asking for the homepage data.
+  </p>
+
+  <h2>What Happens in the Backend?</h2>
+
+  <ul>
+    <li>The request first reaches YouTube’s load balancer.</li>
+    <li>The load balancer forwards the request to an available server.</li>
+    <li>The server checks whether the user is logged in or not.</li>
+    <li>Homepage data such as trending videos and recommendations is fetched from the database.</li>
+    <li>The server sends a response back to the client.</li>
+  </ul>
+
+  <h2>Why This Step Is Important</h2>
+
+  <p>
+    This step explains the <strong>client–server architecture</strong> and how
+    YouTube handles millions of user requests efficiently.
+  </p>
+
+  <p class="summary">
+    <strong>In simple words:</strong>  
+    Opening YouTube means sending a request to the server, processing data in the backend,
+    and receiving content as a response.
+  </p>
+
+</div>
+
+</body>
+</html>

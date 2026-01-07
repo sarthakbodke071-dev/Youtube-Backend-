@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 4 – Likes, Views & Comments</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background: white;
+  max-width: 900px;
+  padding: 25px;
+  border-left: 6px solid red;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: red;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid red;
+}
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Step 4: Likes, Views & Comments</h1>
+
+  <p>
+    While watching a video, users can interact with it by liking, commenting,
+    or simply watching the video.
+  </p>
+
+  <p>
+    Each interaction is sent from the client back to the YouTube backend server
+    as a request.
+  </p>
+
+  <h2>What Happens in the Backend?</h2>
+
+  <ul>
+    <li>The backend receives interaction data from the client.</li>
+    <li>When a video is watched, the view count is increased.</li>
+    <li>When a user likes a video, the like count is updated.</li>
+    <li>User comments are stored in the database.</li>
+    <li>The updated data is saved securely.</li>
+  </ul>
+
+  <h2>Why This Step Is Important</h2>
+
+  <ul>
+    <li>Tracks user engagement.</li>
+    <li>Helps YouTube rank popular videos.</li>
+    <li>Improves recommendation accuracy.</li>
+  </ul>
+
+  <p class="summary">
+    <strong>In simple words:</strong><br>
+    Whenever a user likes, watches, or comments on a video, YouTube sends this
+    information to the backend and updates the database.
+  </p>
+
+</div>
+
+</body>
+</html>

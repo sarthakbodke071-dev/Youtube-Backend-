@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 2 – User Clicks a Video</title>
+    <style>
+        body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background: white;
+  max-width: 900px;
+  padding: 25px;
+  border-left: 6px solid red;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: red;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid red;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Step 2: User Clicks a Video</h1>
+
+  <p>
+    After the YouTube homepage is loaded, the user selects and clicks on a video.
+    This action sends a new request from the client to the YouTube backend.
+  </p>
+
+  <p>
+    The request contains the <strong>Video ID</strong>, which uniquely identifies
+    the selected video.
+  </p>
+
+  <h2>What Happens in the Backend?</h2>
+
+  <ul>
+    <li>The backend server receives the video request.</li>
+    <li>The server uses the video ID to search the database.</li>
+    <li>Video metadata such as title, description, likes, views, and comments is retrieved.</li>
+    <li>The server verifies video availability and access permissions.</li>
+    <li>The backend prepares the video streaming information.</li>
+  </ul>
+
+  <h2>Why This Step Is Important</h2>
+
+  <p>
+    This step shows how YouTube manages millions of videos using
+    <strong>unique identifiers</strong> and database queries.
+  </p>
+
+  <p class="summary">
+    <strong>In simple words:</strong><br>
+    When a user clicks a video, YouTube finds the video details from the database
+    before starting video playback.
+  </p>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Step 3 – Video Streaming</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+}
+
+.container {
+  background: white;
+  max-width: 900px;
+  padding: 25px;
+  border-left: 6px solid red;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: red;
+  margin-top: 25px;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.summary {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid red;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Step 3: Video Streaming</h1>
+
+  <p>
+    After the video details are fetched from the database, YouTube starts
+    delivering the video content to the user.
+  </p>
+
+  <p>
+    Instead of downloading the entire video at once, YouTube uses
+    <strong>video streaming</strong>, where the video is sent in small parts
+    called <strong>chunks</strong>.
+  </p>
+
+  <h2>What Happens in the Backend?</h2>
+
+  <ul>
+    <li>The backend locates the video file on the server or CDN.</li>
+    <li>The video is divided into small chunks.</li>
+    <li>Chunks are sent to the client based on network speed.</li>
+    <li>The next chunks are sent while the current part is playing.</li>
+    <li>Playback continues smoothly without full download.</li>
+  </ul>
+
+  <h2>Why Streaming Is Used</h2>
+
+  <ul>
+    <li>Video starts playing faster.</li>
+    <li>Less data is wasted if the user stops watching.</li>
+    <li>Works well on slow or unstable internet connections.</li>
+  </ul>
+
+  <p class="summary">
+    <strong>In simple words:</strong><br>
+    YouTube sends the video little by little so users can start watching
+    immediately without waiting for the full file to download.
+  </p>
+
+</div>
+
+</body>
+</html>

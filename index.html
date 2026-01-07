@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>How YouTube Backend Works</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+  <h1>YouTube Backend – Step by Step Explanation</h1>
+  <div class = "header">YouTube Youtube Youtube Youtube Youtube Youtube Youtube Youtube Youtube YouTube YouTube YouTube YouTube</div>
+</header>
+
+<div class="chart">
+  <a href="./CHART.html"><input class = "chartbutton" type="button" value="YouTube Backend Flowchart"></a>
+</div>
+<div class="container">
+
+  <div class="step">
+    <h2>Step 1: User Opens YouTube</h2>
+    <p>The client (browser/app) sends a request to YouTube servers.</p>
+    <a href="STEP1.html"><button onclick="show(2)">Show Backend Action</button></a>
+    <div id="step1" class="output">
+      ➜ HTTP Request sent to YouTube Server
+    </div>
+  </div>
+
+  <div class="step">
+    <h2>Step 2: User Clicks a Video</h2>
+    <p>YouTube checks video ID and metadata from database.</p>
+    <a href="STEP2.html"><button onclick="show(2)">Show Backend Action</button></a>
+    <div id="step2" class="output">
+      ➜ Video details fetched from database
+    </div>
+  </div>
+
+  <div class="step">
+    <h2>Step 3: Video Streaming</h2>
+    <p>Video is streamed in chunks instead of full download.</p>
+    <a href="STEP3.html"><button onclick="show(2)">Show Backend Action</button></a>
+    <div id="step3" class="output">
+      ➜ Video data streamed via CDN in small packets
+    </div>
+  </div>
+
+  <div class="step">
+    <h2>Step 4: Likes, Views & Comments</h2>
+    <p>User interaction is sent back to backend.</p>
+    <a href="STEP4.html"><button onclick="show(2)">Show Backend Action</button></a>
+    <div id="step4" class="output">
+      ➜ Database updated with likes/views/comments
+    </div>
+  </div>
+
+  <div class="step">
+    <h2>Step 5: Recommendation System</h2>
+    <p>YouTube suggests videos using algorithms.</p>
+    <a href="STEP5.html"><button onclick="show(2)">Show Backend Action</button></a>
+    <div id="step5" class="output">
+      ➜ Recommendation algorithm selects similar videos
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
